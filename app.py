@@ -77,7 +77,7 @@ def update_strategy(rebalance_pct):
     text = [
         html.H4("Resolución Estratégica:"),
         html.P(f"Al rebalancear un {rebalance_pct}% de TV hacia Radio, estás moviendo ${round(money_change, 2)} a un canal con mayor retorno marginal."),
-        html.P(f"Estimación: Las ventas podrían optimizarse un {round(rebalance_pct * elasticities["Radio"], 2)}% manteniendo el presupuesto constante.")
+        html.P(f"Estimación: Las ventas podrían optimizarse un {round(rebalance_pct * elasticities['Radio'], 2)}% manteniendo el presupuesto constante.")
     ]
 
     return piechart, barchart, scatter, text
