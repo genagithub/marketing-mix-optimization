@@ -3,7 +3,7 @@
 #### 🎯 Contexto del problema de negocio 
 El área de Finanzas delega en el equipo de Marketing la distribución del presupuesto publicitario, esta asignación de la inversión inicial se define mediante un acuerdo mutuo entre ambas áreas para co-diseñar la estrategia de pauta, debido a la dinámica comercial del negocio el retorno de esta inversión no es inmediato: los ingresos generados por las campañas se calculan, consolidan y recolectan formalmente tras un periodo de maduración de dos meses. Históricamente la empresa opera bajo una distribución jerárquica (tradicional), donde el canal de TV absorbe la gran mayoría del presupuesto por una amplia diferencia sin considerar su elasticidad respecto a las ventas. 
 
-El objetivo es, a través de un histórico de campañas bimestrales consolidadas de los últimos 2 años, modelar y cuantificar el retorno de inversión de medios. A partir de este modelado estadístico simular una redistribución óptima del presupuesto que maximice el ingreso, reduciendo la saturación en canales de alto volumen y eliminando ineficiencias en el gasto.
+El objetivo es, a través de un histórico de campañas bimestrales consolidadas, modelar y cuantificar el retorno de inversión de medios. A partir de este modelado estadístico simular una redistribución óptima del presupuesto que maximice el ingreso, reduciendo la saturación en canales de alto volumen y eliminando ineficiencias en el gasto.
 
 --- 
 
