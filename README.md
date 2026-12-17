@@ -24,15 +24,16 @@ Previo a implementar cualquier rebalanceo de presupuesto, se probó la precisió
 ---
 
 #### 🚀 Solución analítica: Simulador estratégico de rebalanceo
-El resultado final es una herramienta interactiva diseñada para la asignación eficiente de recursos, transformando los datos históricos de pauta publicitaria en un entorno seguro de simulación financiera que opera bajo tres capacidades clave:
-- **Auditoría de inversión:** Analiza de forma previa la distribución actual de los canales, midiendo con precisión su proporción en los costos totales para detectar oportunidades de retorno marginal desaprovechadas.
-- **Simulación de presupuesto:** Permite mover palancas de inversión de forma específica para los canales TV y Radio específicamente, evaluando diferentes escenarios de distribución.
-- **Rebalanceo seguro del mix de medios:** Faculta al equipo a redistribuir el presupuesto histórico bajo la frontera de eficiencia, visualizando el impacto estratégico en los ingresos antes de ejecutar la inversión real en el mercado.
+El resultado final es una aplicación interactiva diseñada como entorno de prueba para la asignación eficiente de recursos, transformando los datos históricos de pauta publicitaria en un entorno de simulación financiera que opera bajo tres capacidades clave:
+
+- **Auditoría de inversión:** Analiza la distribución actual de los canales, midiendo su proporción en los costos totales y su elasticidad marginal para detectar oportunidades de retorno desaprovechadas.
+- **Simulación de presupuesto:** Permite ajustar dinámicamente las palancas de inversión entre TV y Radio, evaluando múltiples escenarios de redistribución a presupuesto constante.
+- **Rebalanceo seguro del mix de medios:** Permite redistribuir el capital histórico dentro de una frontera de eficiencia validada, proyectando el impacto en las ventas antes de comprometer inversión real en el mercado.
 
 ---
 
-#### 🎯 Propósito: Impacto directo (Discovery)
-**Reingeniería de la cartera de inversión:** A través de auditoría analítica propone optimizar el capital existente mediante la desinversión parcial en medios tradicionales de Televisión —cuyo rendimiento ha entrado en una fase de estancamiento— y ejecutar una reasignación táctica de esos recursos principalmente hacia la Radio, actuando como un motor de recomendación estratégica para la toma de decisiones ejecutivas. Esta diversificación inteligente no solo maximizará el margen neto por campaña, sino que también acelerará el retorno de inversión (ROI), dinamizando el flujo de caja operativo.
+#### 🎯 Propósito: Impacto directo (Dsicovery)
+**Reingeniería de la cartera de inversión:** A través de una auditoría econométrica, fundamenta la optimización del capital existente mediante la desinversión parcial en Televisión —cuyo rendimiento muestra señales de saturación— y propone una reasignación táctica de esos recursos hacia el canal de Radio, con un fuerte potencial de elasticidad. Funciona como un respaldo cuantitativo para ciclos de planificación comercial: la redistribución propuesta no solo maximiza el margen neto por campaña, sino que también acelera el retorno sobre la inversión (ROI) y dinamiza el flujo de caja operativo.
 
 ---
 
