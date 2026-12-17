@@ -16,8 +16,10 @@ app = dash.Dash(__name__)
 server = app.server
 
 app.layout = html.Div(id="body", className="e2_body", children=[
-    html.A(href="https://github.com/genagithub/marketing-mix-optimization/blob/main/README.md", children=[html.H1("Estrategia de Inversión: del volumen a la rentabilidad", className="e2_title")]),
-    
+        html.Div(id="div_title", className="e2_div_title", children=[
+        html.H1("Estrategia de inversión: del volumen a la rentabilidad", id="title", className="e2_title"), 
+        html.Span("—", className="e2_span"), 
+        html.A("Documentación📖", href="https://github.com/genagithub/marketing-mix-optimization/blob/main/README.md", target="_blank", id="link", className="e2_link")]),
     html.Div(className="e2_div_stats", children=[
         html.Div([html.H3("Margen Neto Promedio: "), html.B(f"${round(mean_margin, 2)}",style={"font-weight":"bold","font-size":"1.2em"})], className="e2_stats"),
         html.Div([html.H3("Elasticidad TV (dominancia): "), html.B(f"{round(elasticities['TV'], 2)}",style={"font-weight":"bold","font-size":"1.2em"})], className="e2_stats"),
